@@ -1,0 +1,14 @@
+{
+  "site_url": "https://starcineplex.com/",
+  "movie_title": "Avengers: Doomsday",
+  "title_aliases": ["Avengers Doomsday"],
+  "extra_urls": [],
+  "interval_seconds": 120,
+  "adaptive_polling": true,
+  "expected_open_time": "2026-12-10 10:00",
+  "fast_interval_seconds": 60,
+  "sound_choice": "chime",
+  "launch_on_startup": false,
+  "minimize_to_tray": true,
+  "auto_start_monitoring": true
+}
